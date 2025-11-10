@@ -1,0 +1,15 @@
+# Spring Boot / Backend
+/kanban-backend/target/
+/kanban-backend/.mvn/
+/kanban-backend/*.log
+
+# React / Frontend
+/kanban-frontend/node_modules/
+/kanban-frontend/dist/
+/kanban-frontend/.vite/
+/kanban-frontend/.env.*
+
+# IDE files
+.idea/
+.vscode/
+*.iml
